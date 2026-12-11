@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitar orçamento — CaioSystem</title>
+  <meta name="description" content="Solicite um orçamento para desenvolvimento de sistemas, ERP, CRM, aplicativos, automação, integrações ou inteligência artificial. Receba um protocolo para acompanhar.">
+  <meta name="theme-color" content="#050816">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Solicitar orçamento — CaioSystem">
+  <meta property="og:image" content="../assets/images/og-caiosystem.jpg">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script type="module" src="../js/pages/orcamento.js"></script>
+</head>
+<body data-page="orcamento" data-root="../">
+  <div data-header></div>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Trilha de navegação"><a href="../index.html">Início</a><span aria-hidden="true">/</span><span>Solicitar orçamento</span></nav>
+        <span class="eyebrow">Orçamento</span>
+        <h1>Conte o seu <span class="text-gradient">desafio</span></h1>
+        <p class="lead">Em poucos minutos você descreve o que precisa. Ao final, recebe um número de protocolo para acompanhar a solicitação.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container quote-layout">
+        <div class="card" id="quote-card">
+          <ol class="stepper" id="stepper" aria-label="Etapas do formulário">
+            <li class="is-active"><span class="bar"></span><span class="label">1. Seus dados</span></li>
+            <li><span class="bar"></span><span class="label">2. Projeto</span></li>
+            <li><span class="bar"></span><span class="label">3. Investimento</span></li>
+            <li><span class="bar"></span><span class="label">4. Revisão</span></li>
+          </ol>
+
+          <form id="quote-form" novalidate>
+            <!-- ETAPA 1 -->
+            <fieldset class="quote-step is-active" data-step="1">
+              <legend class="sr-only">Seus dados</legend>
+              <h2>Seus dados</h2>
+              <div class="form-row">
+                <div class="field">
+                  <label for="q-name">Nome completo <span class="req">*</span></label>
+                  <input class="input" id="q-name" name="full_name" autocomplete="name" maxlength="120">
+                  <span class="field-error"></span>
+                </div>
+                <div class="field">
+                  <label for="q-email">E-mail <span class="req">*</span></label>
+                  <input class="input" id="q-email" name="email" type="email" autocomplete="email" maxlength="254">
+                  <span class="field-error"></span>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="q-phone">Telefone / WhatsApp <span class="req">*</span></label>
+                  <input class="input" id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="(00) 00000-0000">
+                  <span class="field-error"></span>
+                </div>
+                <div class="field">
+                  <label for="q-company">Nome da empresa</label>
+                  <input class="input" id="q-company" name="company" autocomplete="organization" maxlength="120">
+                </div>
+              </div>
+              <div class="field">
+                <label for="q-segment">Segmento empresarial <span class="req">*</span></label>
+                <select class="select" id="q-segment" name="segment"><option value="">Selecione…</option></select>
+                <span class="field-error"></span>
+              </div>
+            </fieldset>
+
+            <!-- ETAPA 2 -->
+            <fieldset class="quote-step" data-step="2">
+              <legend class="sr-only">Sobre o projeto</legend>
+              <h2>Sobre o projeto</h2>
+              <div class="field">
+                <label for="q-service">Serviço desejado <span class="req">*</span></label>
+                <select class="select" id="q-service" name="service"><option value="">Carregando serviços…</option></select>
+                <span class="field-error"></span>
+              </div>
+              <div class="field">
+                <label for="q-problem">Descrição do problema <span class="req">*</span></label>
+                <textarea class="textarea" id="q-problem" name="problem_description" maxlength="5000" rows="5" placeholder="Ex.: Controlamos pedidos e estoque em planilhas e sempre há divergência entre setores…"></textarea>
+                <span class="field-hint">Quanto mais contexto, melhor a nossa análise. <span data-count="problem_description">0</span>/5000</span>
+                <span class="field-error"></span>
+              </div>
+              <div class="field">
+                <label for="q-goal">Objetivo do projeto <span class="req">*</span></label>
+                <textarea class="textarea" id="q-goal" name="project_goal" maxlength="3000" rows="3" placeholder="Ex.: Centralizar as informações e reduzir o tempo de fechamento mensal."></textarea>
+                <span class="field-error"></span>
+              </div>
+              <div class="field">
+                <label for="q-features">Funcionalidades desejadas</label>
+                <textarea class="textarea" id="q-features" name="desired_features" maxlength="5000" rows="4" placeholder="Liste o que imagina para a solução: cadastros, relatórios, integrações, aplicativo, permissões…"></textarea>
+              </div>
+            </fieldset>
+
+            <!-- ETAPA 3 -->
+            <fieldset class="quote-step" data-step="3">
+              <legend class="sr-only">Investimento e prazo</legend>
+              <h2>Investimento e prazo</h2>
+              <div class="field">
+                <span class="field-label" id="budget-label">Faixa de investimento <span class="req">*</span></span>
+                <div class="option-grid" id="budget-options" role="radiogroup" aria-labelledby="budget-label"></div>
+                <span class="field-error"></span>
+              </div>
+              <div class="field">
+                <label for="q-deadline">Prazo desejado <span class="req">*</span></label>
+                <select class="select" id="q-deadline" name="deadline"><option value="">Selecione…</option></select>
+                <span class="field-error"></span>
+              </div>
+              <div class="field">
+                <span class="field-label">Anexos (opcional)</span>
+                <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-describedby="drop-hint">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>
+                  <strong>Clique ou arraste arquivos aqui</strong>
+                  <div class="small" id="drop-hint"></div>
+                </div>
+                <input type="file" id="file-input" multiple hidden>
+                <div class="file-list" id="file-list"></div>
+              </div>
+            </fieldset>
+
+            <!-- ETAPA 4 -->
+            <fieldset class="quote-step" data-step="4">
+              <legend class="sr-only">Revisão</legend>
+              <h2>Revise e envie</h2>
+              <div class="review-list" id="review"></div>
+              <div class="hp-field" aria-hidden="true">
+                <label for="q-website">Website</label>
+                <input id="q-website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="field">
+                <label class="checkbox"><input type="checkbox" name="consent"> <span>Autorizo o uso dos dados informados para análise e retorno desta solicitação, conforme a <a class="link" href="privacidade.html" target="_blank">política de privacidade</a>.</span></label>
+                <span class="field-error"></span>
+              </div>
+              <div id="submit-feedback"></div>
+            </fieldset>
+
+            <div class="quote-nav">
+              <button type="button" class="btn btn-ghost" id="btn-prev" hidden>Voltar</button>
+              <span></span>
+              <button type="button" class="btn btn-primary" id="btn-next">Continuar</button>
+              <button type="submit" class="btn btn-accent" id="btn-submit" hidden>Enviar solicitação</button>
+            </div>
+          </form>
+
+          <div id="quote-success" hidden></div>
+        </div>
+
+        <aside class="quote-aside">
+          <div class="card card-sm">
+            <h3 class="h3 mb-1" style="font-size:1rem">Como funciona</h3>
+            <ul class="check-list small">
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Você recebe um protocolo assim que enviar.</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Nossa equipe analisa e entra em contato.</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>A proposta chega na área do cliente para aprovação.</span></li>
+            </ul>
+          </div>
+          <div class="card card-sm">
+            <h3 class="h3 mb-1" style="font-size:1rem">Já tem conta?</h3>
+            <p class="small muted">Entre na área do cliente para ver todas as suas solicitações, propostas e projetos em um só lugar.</p>
+            <a class="btn btn-ghost btn-sm mt-2" href="login.html?next=orcamento.html" id="login-hint">Entrar</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div data-footer></div>
+</body>
+</html>
