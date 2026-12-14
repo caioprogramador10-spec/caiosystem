@@ -1,9 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /pages/cliente.html
-Disallow: /pages/admin.html
-Disallow: /pages/nova-senha.html
-Disallow: /database/
-Disallow: /supabase/
-# Após publicar, gere o sitemap (npm run sitemap -- https://seu-dominio) e descomente:
-# Sitemap: https://seu-dominio/sitemap.xml
