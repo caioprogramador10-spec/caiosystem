@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar — CaioSystem</title>
+  <meta name="description" content="Acesse a área do cliente ou o painel administrativo da CaioSystem.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#050816">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <script type="module" src="../js/pages/auth-pages.js"></script>
+</head>
+<body data-page="login" data-root="../">
+  <div data-header></div>
+  <main id="conteudo" class="auth-page">
+    <aside class="auth-side" aria-hidden="true">
+      <div class="inner center">
+        <img src="../assets/mascot/caiosystem-mascote-sm.webp" alt="" width="572" height="687">
+        <h2 class="h3">Área do cliente CaioSystem</h2>
+        <p class="muted">Acompanhe solicitações, aprove propostas, veja o progresso dos projetos e converse com a nossa equipe em um só lugar.</p>
+      </div>
+    </aside>
+    <div class="auth-main">
+      <div class="auth-card">
+        <div>
+          <span class="eyebrow">Bem-vindo de volta</span>
+          <h1 class="mt-1">Entrar</h1>
+          <p class="muted mt-1">Acesse sua área do cliente.</p>
+        </div>
+        <div id="auth-feedback"></div>
+        <form class="form" id="login-form" novalidate>
+          <div class="field">
+            <label for="l-email">E-mail</label>
+            <input class="input" id="l-email" name="email" type="email" autocomplete="email" maxlength="254">
+            <span class="field-error"></span>
+          </div>
+          <div class="field">
+            <label for="l-password">Senha</label>
+            <div class="input-group"><input class="input" id="l-password" name="password" type="password" autocomplete="current-password" maxlength="72"><button type="button" class="btn-toggle" data-toggle-password aria-label="Mostrar senha"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+            <span class="field-error"></span>
+          </div>
+          <div class="flex justify-between items-center small"><span></span><a class="link" href="recuperar-senha.html">Esqueci minha senha</a></div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Entrar</button>
+        </form>
+        <p class="auth-footer">Ainda não tem conta? <a class="link" href="cadastro.html">Criar conta</a></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
