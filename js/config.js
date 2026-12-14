@@ -19,10 +19,10 @@
  */
 export const CONFIG = {
   /** URL do projeto Supabase. Ex.: 'https://abcdefghijk.supabase.co' */
-  supabaseUrl: '',
+  supabaseUrl: "https://hxznxsjpzjvsmcdxzlit.supabase.co",
 
   /** Chave pública (anon / publishable) do projeto Supabase. */
-  supabaseAnonKey: '',
+  supabaseAnonKey: "sb_publishable_jl35iN4i7Gg3DC4CtsnINg_JftIgLiY",
 
   /** URL pública do site, sem barra no final. Ex.: 'https://www.caiosystem.com.br' */
   siteUrl: '',
