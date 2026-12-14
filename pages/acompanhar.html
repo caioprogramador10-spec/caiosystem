@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acompanhar solicitação — CaioSystem</title>
+  <meta name="description" content="Consulte o andamento da sua solicitação de orçamento ou contato informando o número de protocolo e o e-mail.">
+  <meta name="theme-color" content="#050816">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="../js/theme-init.js"></script>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/premium.css">
+  <link rel="stylesheet" href="../css/theme-light.css">
+  <script type="module" src="../js/pages/acompanhar.js"></script>
+</head>
+<body data-page="acompanhar" data-root="../">
+  <div data-header></div>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Trilha de navegação"><a href="../index.html">Início</a><span aria-hidden="true">/</span><span>Acompanhar solicitação</span></nav>
+        <span class="eyebrow">Acompanhamento</span>
+        <h1>Acompanhe sua <span class="text-gradient">solicitação</span></h1>
+        <p class="lead">Informe o número de protocolo recebido e o e-mail usado no envio.</p>
+      </div>
+    </section>
+    <section class="section-sm">
+      <div class="container" style="max-width:760px">
+        <div class="card">
+          <form class="form" id="track-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="t-protocol">Protocolo <span class="req">*</span></label>
+                <input class="input" id="t-protocol" name="protocol" placeholder="CS-2026-000001" maxlength="20" autocomplete="off" style="text-transform:uppercase">
+                <span class="field-error"></span>
+              </div>
+              <div class="field">
+                <label for="t-email">E-mail <span class="req">*</span></label>
+                <input class="input" id="t-email" name="email" type="email" autocomplete="email" maxlength="254">
+                <span class="field-error"></span>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Consultar</button>
+          </form>
+          <div class="track-result" id="track-result" aria-live="polite"></div>
+        </div>
+        <p class="center muted small mt-3">Tem conta na área do cliente? <a class="link" href="login.html">Entre</a> para ver todas as suas solicitações, propostas e projetos.</p>
+      </div>
+    </section>
+  </main>
+  <div data-footer></div>
+</body>
+</html>

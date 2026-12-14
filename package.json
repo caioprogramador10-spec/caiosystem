@@ -1,0 +1,19 @@
+{
+  "name": "caiosystem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CaioSystem — Tecnologia & Soluções. Plataforma digital (HTML, CSS, JavaScript puro + Supabase).",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "seed": "node tools/generate-seed.mjs",
+    "test": "node tests/database.test.mjs && node tests/frontend.test.mjs",
+    "test:db": "node tests/database.test.mjs",
+    "test:frontend": "node tests/frontend.test.mjs",
+    "sitemap": "node tools/generate-sitemap.mjs",
+    "build": "node tools/build.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.2.17"
+  }
+}
