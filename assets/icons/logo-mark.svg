@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="CaioSystem">
+  <defs>
+    <linearGradient id="cs-g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="0.55" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#ff7a1a"/>
+    </linearGradient>
+    <linearGradient id="cs-g2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <path d="M33.75 10.07A17 17 0 1 0 33.75 37.93" fill="none" stroke="url(#cs-g1)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M29.16 16.63A9 9 0 1 0 29.16 31.37" fill="none" stroke="url(#cs-g2)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="38" cy="11" r="3.2" fill="#ffa23a"/>
+</svg>

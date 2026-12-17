@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova senha — CaioSystem</title>
+  <meta name="description" content="Defina uma nova senha de acesso.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#050816">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="../js/theme-init.js"></script>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/premium.css">
+  <link rel="stylesheet" href="../css/theme-light.css">
+  <script type="module" src="../js/pages/auth-pages.js"></script>
+</head>
+<body data-page="nova-senha" data-root="../">
+  <div data-header></div>
+  <main id="conteudo" class="auth-page">
+    <aside class="auth-side" aria-hidden="true">
+      <div class="inner center">
+        <img src="../assets/mascot/caiosystem-mascote-sm.webp" alt="" width="572" height="687">
+        <h2 class="h3">Área do cliente CaioSystem</h2>
+        <p class="muted">Acompanhe solicitações, aprove propostas, veja o progresso dos projetos e converse com a nossa equipe em um só lugar.</p>
+      </div>
+    </aside>
+    <div class="auth-main">
+      <div class="auth-card">
+        <div>
+          <span class="eyebrow">Recuperação de acesso</span>
+          <h1 class="mt-1">Definir nova senha</h1>
+          <p class="muted mt-1" id="reset-intro">Validando o link de recuperação…</p>
+        </div>
+        <div id="auth-feedback"></div>
+        <form class="form" id="reset-form" novalidate hidden>
+          <div class="field">
+            <label for="n-password">Nova senha</label>
+            <div class="input-group"><input class="input" id="n-password" name="password" type="password" autocomplete="new-password" maxlength="72"><button type="button" class="btn-toggle" data-toggle-password aria-label="Mostrar senha"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+            <div class="password-meter" aria-hidden="true"><span></span></div>
+            <span class="field-hint">Mínimo de 8 caracteres, com letras e números.</span>
+            <span class="field-error"></span>
+          </div>
+          <div class="field">
+            <label for="n-password2">Confirmar nova senha</label>
+            <input class="input" id="n-password2" name="password2" type="password" autocomplete="new-password" maxlength="72">
+            <span class="field-error"></span>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Salvar nova senha</button>
+        </form>
+        <p class="auth-footer"><a class="link" href="recuperar-senha.html">Solicitar novo link</a></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
